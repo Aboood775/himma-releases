@@ -2,6 +2,8 @@
 
 <p align="center"><b>A Windows AI agent, Arabic-first, that works on your PC and asks before anything with a side effect.</b></p>
 
+<p align="center"><a href="https://himma.himma-app77.workers.dev"><b>الموقع والتنزيل</b></a> · <a href="https://himma.himma-app77.workers.dev/en"><b>Website and download</b></a></p>
+
 Himma reads and organizes your files, writes Word and Excel documents, and answers your email.
 Before it sends, deletes or changes anything, it shows exactly what it is about to do and waits for your approval.
 
@@ -19,6 +21,7 @@ Node + TypeScript core, Tauri v2 desktop shell, React + Vite interface.
 
 ## Download
 
+The [website](https://himma.himma-app77.workers.dev/en) has the buttons for Windows, Android and iPhone.
 Windows installers are published on this repo's [Releases](../../releases) page.
 The source code is private.
 
